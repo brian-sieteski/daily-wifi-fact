@@ -2,492 +2,493 @@
  "brand": "Daily WiFi Fact",
  "hashtags": [
   "WiFi",
-  "Networking",
-  "HomeNetwork",
-  "IT"
+  "WLAN",
+  "RF",
+  "Wireless",
+  "Networking"
  ],
  "launch": "2026-12-18",
  "timezone": "America/New_York",
  "facts": [
   {
-   "f": "On 2.4 GHz in the US, only channels 1, 6 and 11 don't overlap.",
-   "p": "Pick one of those three for your router. Anything in between collides with its neighbors."
+   "f": "dBm is power relative to 1 milliwatt. 0 dBm is 1 mW, and 20 dBm is 100 mW.",
+   "p": "Every +10 dB is ten times the power, and every +3 dB is double."
   },
   {
-   "f": "The 5 GHz band is faster, but walls absorb it more than 2.4 GHz.",
-   "p": "Use 5 GHz in the same room as the router and 2.4 GHz for far corners."
+   "f": "The rule of 3 and 10: +3 dB doubles power, -3 dB halves it, +10 dB multiplies it by ten.",
+   "p": "Memorize it and you can do most link-budget math in your head."
   },
   {
-   "f": "\"Wi-Fi\" doesn't stand for anything. The name came from a branding agency in 1999.",
-   "p": "\"Wireless Fidelity\" was a tagline added later, not the origin."
+   "f": "Free-space path loss rises about 6 dB every time distance doubles.",
+   "p": "Indoors, walls and clutter make real-world loss steeper."
   },
   {
-   "f": "Microwave ovens run near 2.45 GHz, right inside the 2.4 GHz WiFi band.",
-   "p": "If calls drop at lunchtime, try the 5 GHz band or move the router away from the kitchen."
+   "f": "At the same distance, 5 GHz loses 6 to 7 dB more free-space path loss than 2.4 GHz.",
+   "p": "Unless power or antenna gain compensates, 5 GHz cells come out smaller."
   },
   {
-   "f": "Wi-Fi 6E opened a brand new 6 GHz band, up to 1,200 MHz of extra spectrum in the US.",
-   "p": "Newer phones and laptops get a quiet lane with far fewer neighbors."
+   "f": "EIRP is transmit power plus antenna gain, minus cable loss.",
+   "p": "Regulators limit EIRP, not just the radio's output power."
   },
   {
-   "f": "Wi-Fi 7 supports 320 MHz channels, with a theoretical top speed of about 46 Gbps.",
-   "p": "Real speeds are far lower, but the wide channels cut congestion on busy networks."
+   "f": "Receive sensitivity is the weakest signal a radio can decode at a given data rate, and faster rates need stronger signals.",
+   "p": "That's why speed drops as clients move away."
   },
   {
-   "f": "A fish tank between you and the router can weaken your signal. Water absorbs 2.4 GHz energy.",
-   "p": "Water in walls, tanks and even people all take a bite out of the signal."
+   "f": "A clean indoor noise floor on a 20 MHz channel is typically near -95 dBm.",
+   "p": "SNR is your signal level minus the noise floor."
   },
   {
-   "f": "In open space, every doubling of distance costs about 6 dB of signal.",
-   "p": "Moving the router 2x closer can matter more than any setting."
+   "f": "Doubling channel width raises the noise floor by about 3 dB.",
+   "p": "That's one hidden cost of 40, 80 and 160 MHz channels."
   },
   {
-   "f": "WPA3 replaced the old key exchange with SAE, which blocks offline password guessing.",
-   "p": "Choose WPA3 or WPA2/WPA3 mixed mode if all your devices support it."
+   "f": "An SNR of 25 dB or more is a common target for reliable high-rate data.",
+   "p": "Voice clients depend on good SNR as much as on strong RSSI."
   },
   {
-   "f": "WEP security was broken so badly it can be cracked in minutes.",
-   "p": "If a device only supports WEP, replace it or isolate it on its own network."
+   "f": "RSSI isn't a standardized scale, so different chipsets can report different numbers for the same signal.",
+   "p": "Calibrate your survey adapter against the clients you care about."
   },
   {
-   "f": "The first 802.11 standard arrived in 1997 and topped out at 2 Mbps.",
-   "p": "Today's home routers are thousands of times faster."
+   "f": "Wavelength in meters is about 300 divided by frequency in MHz, so 2.4 GHz is about 12.5 cm.",
+   "p": "Shorter waves at 5 and 6 GHz are absorbed and blocked more easily."
   },
   {
-   "f": "Wi-Fi 4, 5 and 6 are friendly names for 802.11n, 802.11ac and 802.11ax.",
-   "p": "Look for the Wi-Fi number on the box, not the letters."
+   "f": "For outdoor links, keep at least 60 percent of the first Fresnel zone clear of obstacles.",
+   "p": "Line of sight alone isn't enough if something sits inside the zone."
   },
   {
-   "f": "Beamforming lets a router concentrate its signal toward your device instead of in all directions.",
-   "p": "It helps most at medium range, where the signal is weak but usable."
+   "f": "Multipath means signals arrive by several routes. MIMO and OFDM turn it from a problem into an advantage.",
+   "p": "Reflective indoor spaces often support more spatial streams."
   },
   {
-   "f": "MU-MIMO lets a router talk to several devices at the same moment instead of taking turns.",
-   "p": "It shines in homes with many phones, TVs and laptops active at once."
+   "f": "A link budget adds transmit power and gains, subtracts losses, and compares the result to receiver sensitivity plus a fade margin.",
+   "p": "Design in about 10 dB of margin for real-world variation."
   },
   {
-   "f": "OFDMA in Wi-Fi 6 splits one channel into slices so many small messages share a single transmission.",
-   "p": "That's why smart homes with dozens of tiny devices feel snappier on Wi-Fi 6."
+   "f": "Client radios usually transmit at lower power than APs, so the uplink often limits range.",
+   "p": "Design the cell edge for your weakest client, not for the AP."
   },
   {
-   "f": "Hiding your network name adds almost no security. Devices still broadcast it when they connect.",
-   "p": "Use a strong WPA3 or WPA2 password instead."
+   "f": "dBi measures antenna gain compared with an ideal isotropic radiator.",
+   "p": "Higher gain focuses energy into a smaller area. It doesn't create any."
   },
   {
-   "f": "A basic range extender that repeats on one radio can cut your throughput roughly in half.",
-   "p": "Mesh systems with a dedicated backhaul, or a wired link, avoid that penalty."
+   "f": "Patch and panel antennas focus RF into a beam, which suits walls, corridors and long halls.",
+   "p": "Read the antenna pattern, not just the gain number."
   },
   {
-   "f": "Some 5 GHz channels are shared with weather radar. Routers must leave them when radar is detected.",
-   "p": "If your network briefly drops for no reason, a DFS channel may be the cause."
+   "f": "Antenna patterns come as azimuth (top view) and elevation (side view) plots.",
+   "p": "Read both before choosing a mounting height and orientation."
   },
   {
-   "f": "A wired Ethernet link between mesh nodes beats wireless backhaul almost every time.",
-   "p": "If you can run a cable, do it."
+   "f": "Beamwidth is the angle over which antenna gain stays within 3 dB of its peak.",
+   "p": "A narrow beam reaches farther but covers a smaller area."
   },
   {
-   "f": "2.4 GHz waves are about 12.5 cm long, 5 GHz about 6 cm. Shorter waves squeeze through gaps less easily.",
-   "p": "That's the physics behind 'faster but shorter range'."
+   "f": "Stadiums and large halls use directional antennas to create many small cells.",
+   "p": "Small cells let you reuse each channel more times."
   },
   {
-   "f": "Many home routers transmit at around 100 milliwatts, far less than your phone's flashlight uses.",
-   "p": "Boosting power rarely helps, because your devices can't shout back as loud."
+   "f": "Coax cable loss rises with frequency, so a run that was fine at 2.4 GHz can cost far more at 5 or 6 GHz.",
+   "p": "Use low-loss cable and keep external-antenna runs short."
   },
   {
-   "f": "Bluetooth shares 2.4 GHz with WiFi and hops between frequencies to dodge interference.",
-   "p": "Crowded Bluetooth gear can still slow a congested 2.4 GHz network."
+   "f": "Every connector, splitter and adapter in an RF path adds loss.",
+   "p": "Keep RF paths short and simple, and check each joint."
   },
   {
-   "f": "A guest network keeps smart plugs, TVs and visitors away from your laptops and files.",
-   "p": "Put IoT devices on the guest network and turn on client isolation."
+   "f": "Human bodies absorb 2.4 and 5 GHz signals, so a full room is weaker than an empty one.",
+   "p": "Design with extra margin where crowds will gather."
   },
   {
-   "f": "Forcing 40 MHz channels on crowded 2.4 GHz leaves no room for your neighbors, or for you.",
-   "p": "Stick to 20 MHz on 2.4 GHz, and use wide channels on 5 or 6 GHz."
+   "f": "Roughly, drywall costs about 3 dB at 5 GHz, brick several more, and reinforced concrete far more.",
+   "p": "Verify wall materials on site rather than assuming."
   },
   {
-   "f": "Signal strength is measured in dBm. Around -67 is good enough for video calls, -80 is unreliable.",
-   "p": "A WiFi analyzer app shows your real numbers in each room."
+   "f": "Low-E glass and metallized window film can block RF strongly.",
+   "p": "Don't count on an outdoor AP to serve the inside of a building."
   },
   {
-   "f": "Wi-Fi 6 added Target Wake Time, so devices can sleep and wake on a schedule to save battery.",
-   "p": "Sensors and phones last longer on a Wi-Fi 6 router."
+   "f": "Elevator shafts, stairwells and fire doors are RF barriers.",
+   "p": "Plan separate coverage if clients move through them."
   },
   {
-   "f": "802.11k, v and r help phones roam between access points without dropping a call.",
-   "p": "For a multi-router setup, look for those standards in the spec sheet."
+   "f": "Metal shelving and racks create strong reflections and shadowing in warehouses.",
+   "p": "Mount APs above racks and verify coverage down the aisles."
   },
   {
-   "f": "Wi-Fi signals bouncing around a room can detect motion, which is what 802.11bf standardizes.",
-   "p": "WiFi is becoming a sensor as well as a connection."
+   "f": "In warehouses, mounting height and stacked inventory change coverage dramatically.",
+   "p": "Re-survey when stock levels or layouts change."
   },
   {
-   "f": "Updating router firmware closes known security holes, and many routers never update on their own.",
-   "p": "Check for updates twice a year, or turn on auto-update."
+   "f": "Outdoors, trees can noticeably weaken 5 GHz links, and wet leaves make it worse.",
+   "p": "Survey seasonally if links cross foliage."
   },
   {
-   "f": "Changing your router's admin password matters as much as changing the WiFi password.",
-   "p": "The admin login controls every setting, and factory logins are widely known."
+   "f": "Diffraction lets signals bend around edges, so corners aren't always dead zones.",
+   "p": "Expect weaker but present signal just past a corner."
   },
   {
-   "f": "WPS PIN setup has a design flaw that lets attackers guess the PIN far faster than an 8-digit code suggests.",
-   "p": "Turn WPS off and join devices with the password instead."
+   "f": "In the US, 2.4 GHz has three non-overlapping 20 MHz channels: 1, 6 and 11.",
+   "p": "Many enterprise designs limit 2.4 GHz to a subset of APs."
   },
   {
-   "f": "A random WiFi passphrase of 12 or more characters is out of reach for guessing attacks. Short common words are not.",
-   "p": "Four or more random words make a strong, memorable passphrase."
+   "f": "The US 5 GHz band offers up to 25 non-overlapping 20 MHz channels when DFS channels are included.",
+   "p": "Using DFS channels more than doubles your channel choices."
   },
   {
-   "f": "Android phones can turn your WiFi password into a QR code that guests scan to join.",
-   "p": "Look for Share in your network's details, then print it for the fridge."
+   "f": "The US 6 GHz band adds 59 channels of 20 MHz: room for 14 at 80 MHz or 7 at 160 MHz.",
+   "p": "That's far more room for wide channels than 5 GHz offers."
   },
   {
-   "f": "Anyone can broadcast a hotspot with the same name as a cafe's WiFi. It's called an evil twin.",
-   "p": "Ask staff for the exact network name before connecting."
+   "f": "Channel reuse planning keeps APs on the same channel far enough apart that they hear each other only faintly.",
+   "p": "More available channels give you more freedom in the plan."
   },
   {
-   "f": "HTTPS keeps the content of your web traffic private, even on open public WiFi.",
-   "p": "Look for the padlock. A VPN adds protection for apps that don't use HTTPS."
+   "f": "Co-channel contention happens when APs on one channel hear each other and must share airtime.",
+   "p": "It's polite sharing, not corruption, but it still costs capacity."
   },
   {
-   "f": "Client isolation stops devices on a guest network from seeing each other.",
-   "p": "Turn it on for guest and smart-home networks."
+   "f": "Adjacent-channel interference is usually worse than co-channel, because APs can't decode each other well enough to take turns.",
+   "p": "Avoid partially overlapping channels such as 2.4 GHz channels 1, 4 and 8."
   },
   {
-   "f": "Once a router stops getting firmware updates, newly found security holes stay open for good.",
-   "p": "If yours is out of support, usually after about five years, replace it."
+   "f": "Enterprise designs generally avoid 40 MHz channels on 2.4 GHz.",
+   "p": "Stick to 20 MHz there."
   },
   {
-   "f": "Remote management lets you reach your router's admin page from the internet, and most homes never need it.",
-   "p": "Turn it off unless you use it."
+   "f": "Wide channels use up spectrum, leaving fewer channels to reuse across a site.",
+   "p": "In dense deployments, 20 or 40 MHz often beats 80 MHz."
   },
   {
-   "f": "UPnP lets apps open ports on your router automatically, and malware can abuse that.",
-   "p": "Disable it if nothing you own needs it. Some game consoles do."
+   "f": "When an AP detects radar on a DFS channel, it must leave and stay off that channel for 30 minutes.",
+   "p": "Clients may briefly lose connectivity when it happens."
   },
   {
-   "f": "MAC address filtering is easy to bypass because MAC addresses can be copied.",
-   "p": "A strong WPA3 or WPA2 password does much more."
+   "f": "Many designers avoid channels 120 to 128 in the US because of weather radar protection rules.",
+   "p": "Check your regulatory domain's DFS rules before planning."
   },
   {
-   "f": "Modern phones can use a different random MAC address for each WiFi network, which reduces tracking.",
-   "p": "Leave 'Private Wi-Fi Address' or 'Randomized MAC' switched on."
+   "f": "Static channel plans suit stable environments. Dynamic radio resource management adapts when conditions change.",
+   "p": "Either way, verify the results with a validation survey."
   },
   {
-   "f": "WPA3 protects past sessions even if your password leaks later. This is called forward secrecy.",
-   "p": "Another reason to switch when your devices support it."
+   "f": "Neighboring networks and rogue APs on your channels count in your plan even though you don't manage them.",
+   "p": "Survey for foreign SSIDs on your channels before go-live."
   },
   {
-   "f": "Smart gadgets are often the weakest link on a home network, and many never get updates.",
-   "p": "Keep them on a guest network, away from your computers."
+   "f": "A spectrum analyzer shows RF energy across a band, including sources a Wi-Fi scan can't see.",
+   "p": "Use it to find interferers and measure the noise floor."
   },
   {
-   "f": "Wi-Fi Enhanced Open encrypts traffic on a network that has no password.",
-   "p": "Look for it on guest networks if your router and phones support it."
+   "f": "Classic Bluetooth hops across 79 channels in the 2.4 GHz band and can still degrade nearby Wi-Fi.",
+   "p": "Heavy Bluetooth audio use is worth checking in 2.4 GHz trouble tickets."
   },
   {
-   "f": "Phones auto-join any saved network name, which is how fake hotspots catch passing devices.",
-   "p": "Remove old open networks from your saved list."
+   "f": "Channels 36 to 48 and 149 to 165 are the US 5 GHz channels that don't require DFS.",
+   "p": "They're the safest choice where radar events are a concern."
   },
   {
-   "f": "The 6 GHz band requires WPA3 or Enhanced Open, so those networks start out more secure.",
-   "p": "Another point for Wi-Fi 6E and Wi-Fi 7 routers."
+   "f": "Airtime, not bandwidth, is the scarce resource on a shared channel.",
+   "p": "Plan for how long each client needs to be on the air."
   },
   {
-   "f": "WiFi is shared airtime. Devices on the same channel take turns, so one busy device slows the rest.",
-   "p": "Pause big downloads and updates during video calls."
+   "f": "Beacons and other management frames go out at low data rates by default, which eats airtime.",
+   "p": "Raising the minimum basic rate trims overhead and shrinks cells."
   },
   {
-   "f": "Your plan speed is the limit at the router. WiFi usually delivers less to each device.",
-   "p": "Test with a wired computer to see what the connection itself gives you."
+   "f": "Disabling the lowest data rates removes legacy 802.11b clients and frees substantial airtime.",
+   "p": "Check for old devices that depend on them first."
   },
   {
-   "f": "The 'link speed' your device shows is not what you'll download at. Real throughput is often around half.",
-   "p": "Judge by a speed test, not by the link speed number."
+   "f": "Every extra SSID on a radio adds beacon overhead.",
+   "p": "Keep it to about three or four SSIDs per radio at most."
   },
   {
-   "f": "For video calls and gaming, latency and jitter matter more than raw Mbps.",
-   "p": "Look at ping and jitter in a speed test, not just download speed."
+   "f": "A client at a low data rate uses far more airtime than one at a high rate sending the same data.",
+   "p": "Enable airtime fairness and keep weak clients from dragging a cell down."
   },
   {
-   "f": "Bufferbloat is lag caused by a saturated connection. Smart queue management (SQM) reduces it.",
-   "p": "Look for SQM, Smart Queue or QoS in your router settings."
+   "f": "Real Wi-Fi throughput is often around half of the PHY data rate.",
+   "p": "Size designs with real throughput, not the number on the box."
   },
   {
-   "f": "A Wi-Fi 4 laptop can't use a gigabit plan over WiFi. Its link rate tops out far below that.",
-   "p": "Use Ethernet or add a Wi-Fi 6 adapter to get more."
+   "f": "Capacity planning should count concurrently active clients, not total associated devices.",
+   "p": "Ask how many are active at peak, and what they're doing."
   },
   {
-   "f": "Cat5e Ethernet cable handles gigabit speeds up to 100 meters.",
-   "p": "No need for fancier cable at home. The type is printed on the jacket."
+   "f": "Voice, video and bulk transfers need different targets. Voice cares about loss and jitter, bulk about throughput.",
+   "p": "Document requirements per application before placing APs."
   },
   {
-   "f": "Most phones and laptops have two WiFi antennas, so the device sets a speed limit, not just the router.",
-   "p": "That's why a faster router sometimes changes less than expected."
+   "f": "High-density designs use lower transmit power and more APs to create smaller cells.",
+   "p": "Small cells with narrower channels beat a few loud APs."
   },
   {
-   "f": "Each step up in channel width (20, 40, 80, 160 MHz) doubles the speed on paper.",
-   "p": "Wider channels also pick up more interference and overlap more neighbors."
+   "f": "If an AP transmits much louder than its clients can, clients hear it but it can't hear them.",
+   "p": "Match AP power to what typical clients can achieve, often 12 to 18 dBm."
   },
   {
-   "f": "Neighbors on your channel slow you down even when they use little data, because everyone shares the airtime.",
-   "p": "A WiFi analyzer app shows which channels are crowded."
+   "f": "Band steering nudges dual-band clients toward 5 or 6 GHz to relieve 2.4 GHz.",
+   "p": "Verify it works. Some clients ignore it."
   },
   {
-   "f": "Many routers pick their WiFi channel only when they start up.",
-   "p": "If the neighborhood got busier, a restart may land you on a better channel."
+   "f": "OFDMA in Wi-Fi 6 improves efficiency when many small packets share a channel, such as voice and IoT traffic.",
+   "p": "Gains show up most at high client counts."
   },
   {
-   "f": "One name for both 2.4 and 5 GHz lets devices pick a band. Separate names give you control.",
-   "p": "If a device clings to the weak band, try separate names."
+   "f": "MU-MIMO needs several compatible clients with traffic at the same moment to pay off.",
+   "p": "Gains are modest in many real deployments, so measure before promising."
   },
   {
-   "f": "Wi-Fi 6 helps most when many devices are busy at once, not for a single device's top speed.",
-   "p": "Upgrade for a crowded home, not only for one faster download."
+   "f": "Each spatial stream adds capacity but needs a strong, clean signal.",
+   "p": "Multi-stream speeds fall off quickly toward the cell edge."
   },
   {
-   "f": "Upload speed matters for video calls, cloud backups and cameras, and many plans give far less upload than download.",
-   "p": "Check your upload number before adding security cameras."
+   "f": "In dense venues, AP count is driven by capacity, not coverage.",
+   "p": "A coverage survey alone won't tell you if 300 users can stream."
   },
   {
-   "f": "4K streaming typically needs about 15 to 25 Mbps per stream.",
-   "p": "Add up the streams running at once to size your plan."
+   "f": "A predictive survey models RF from floor plans and wall types. A passive survey measures what's actually there.",
+   "p": "Always validate predictions on site."
   },
   {
-   "f": "TVs and game consoles that stay in one place usually do better on Ethernet.",
-   "p": "A cable gives steadier latency than even a good WiFi link."
+   "f": "An active survey connects to the network to measure real throughput and roaming.",
+   "p": "It's the best way to validate a finished install."
   },
   {
-   "f": "A single 1080p security camera streaming all day can use a few Mbps of upload.",
-   "p": "Several cameras can fill a small upload connection."
+   "f": "An 'AP on a stick' survey places a real AP at planned spots to measure how real signals behave.",
+   "p": "It's especially valuable in warehouses, hospitals and older buildings."
   },
   {
-   "f": "WiFi signal spreads outward and downward from the router, so a high shelf beats the floor.",
-   "p": "Try a shelf, not a cabinet or the space behind the TV."
+   "f": "A wrong floor plan scale ruins a predictive design.",
+   "p": "Measure a known distance on site, such as a corridor, to calibrate."
   },
   {
-   "f": "Mirrors, metal objects and large appliances reflect or block WiFi.",
-   "p": "Keep the router out of metal cabinets and away from the fridge."
+   "f": "Predictive accuracy depends on wall types and attenuation values. A concrete wall entered as drywall gives a bad plan.",
+   "p": "Check materials on site."
   },
   {
-   "f": "Brick and concrete weaken WiFi more than drywall, and metal blocks it almost completely.",
-   "p": "Count the walls between you and the router, not just the distance."
+   "f": "Design for the weakest client, such as a scanner or a phone, not the best laptop.",
+   "p": "Survey with an adapter that behaves like your real clients."
   },
   {
-   "f": "Router antennas radiate in a donut shape, strongest sideways and weakest straight up or down from the tip.",
-   "p": "In a two-story home, angle some antennas horizontally."
+   "f": "Common design targets are about -67 dBm for voice and video and about -70 dBm for data.",
+   "p": "Check your vendor's design guide, because targets vary with client radios."
   },
   {
-   "f": "The best router spot is usually central, not in the corner where the cable comes in.",
-   "p": "A longer Ethernet cable can be worth it."
+   "f": "Common guidance is 15 to 20 percent cell overlap for data and more for voice.",
+   "p": "Overlap should be measured at roaming thresholds, not at full power."
   },
   {
-   "f": "Powerline adapters send data over your home's electrical wiring, and results vary with wiring quality.",
-   "p": "Plug directly into the wall, not into a power strip."
+   "f": "Design the 5 GHz band first, then see what 2.4 GHz adds.",
+   "p": "5 GHz capacity usually decides the AP count."
   },
   {
-   "f": "MoCA adapters turn existing coax cable into a fast wired network.",
-   "p": "Handy if your home already has coax outlets in many rooms."
+   "f": "Plan the switch ports and PoE budget along with AP locations.",
+   "p": "Newer APs can need more PoE power than older ones. Check each spec sheet."
   },
   {
-   "f": "Mesh nodes work best where the main signal is still strong, not at the edge of coverage.",
-   "p": "Place each node about one or two rooms from the last."
+   "f": "802.3af, 802.3at and 802.3bt supply up to about 15.4 W, 30 W and 60 to 90 W at the switch.",
+   "p": "Cable loss means the AP receives less than the switch supplies."
   },
   {
-   "f": "Cordless phones, baby monitors and some wireless cameras use 2.4 GHz and can interfere with WiFi.",
-   "p": "Move your devices to 5 GHz if drops line up with their use."
+   "f": "Ceiling mounting generally gives better coverage than wall mounting, unless the AP is designed for walls.",
+   "p": "Follow the manufacturer's recommended orientation."
   },
   {
-   "f": "Older homes with plaster over metal mesh can block WiFi surprisingly well.",
-   "p": "A wired access point in the affected room fixes it."
+   "f": "An AP designed for ceilings can perform differently when mounted on a wall.",
+   "p": "Check the vendor's antenna pattern for each mounting style."
   },
   {
-   "f": "Indoor routers rarely cover a yard well. Weatherproof outdoor access points do.",
-   "p": "Mount one under an eave and run a cable to it."
+   "f": "Signal in a hallway doesn't mean signal inside the rooms off it.",
+   "p": "In hotels and hospitals, in-room APs often beat corridor designs."
   },
   {
-   "f": "Power over Ethernet sends power and data over one cable, so an access point can go anywhere you can run a wire.",
-   "p": "Ceiling mounting often gives the best coverage."
+   "f": "Imaging suites and lead-lined walls can create RF dead zones.",
+   "p": "Survey those spaces specifically."
   },
   {
-   "f": "Every 3 dB change in signal means double or half the power, and 10 dB means ten times.",
-   "p": "So -70 dBm is far weaker than -60 dBm, not just a bit."
+   "f": "A post-install validation survey confirms the design meets requirements and catches install errors.",
+   "p": "Keep the results as a baseline for future troubleshooting."
   },
   {
-   "f": "Signal-to-noise ratio matters as much as signal strength. A strong signal in a noisy place still performs badly.",
-   "p": "Aim for a signal at least about 25 dB above the noise."
+   "f": "Name APs to match room numbers and floors.",
+   "p": "Clear labels save hours when troubleshooting."
   },
   {
-   "f": "High-gain antennas stretch coverage sideways and flatten it vertically.",
-   "p": "They suit a long single-story home but can hurt in a multi-story one."
+   "f": "A design sized for today's client count can fail within a year or two.",
+   "p": "Ask about expected device growth before finalizing AP counts."
   },
   {
-   "f": "Phones can hold on to a distant access point even when a closer one is available. These are sticky clients.",
-   "p": "Toggling WiFi off and on makes the phone choose again."
+   "f": "A heat map shows predicted or measured coverage, but not capacity or interference.",
+   "p": "Pair coverage maps with SNR and channel-utilization views."
   },
   {
-   "f": "Wi-Fi 5 (802.11ac) only works on 5 GHz. 'Dual-band AC' routers use older 802.11n on 2.4 GHz.",
-   "p": "That's why 2.4 GHz can lag even on a newer router."
+   "f": "Set the regulatory country code correctly on every AP.",
+   "p": "It determines which channels and power levels the radios may use."
   },
   {
-   "f": "Wi-Fi 7 adds Multi-Link Operation, so a device can use several bands at once.",
-   "p": "It improves reliability and latency, not just speed."
+   "f": "Clients, not APs, decide when to roam.",
+   "p": "Design RF so a clearly better AP is available when a client should move."
   },
   {
-   "f": "Wi-Fi 7 uses 4096-QAM, packing more data into each signal than Wi-Fi 6's 1024-QAM.",
-   "p": "The gain needs a strong, clean signal, so stay close to the router."
+   "f": "Sticky clients cling to a far AP because their roam threshold is below the signal they still have.",
+   "p": "Smaller cells and lower AP power help push clients along."
   },
   {
-   "f": "Devices drop to simpler modulation as the signal weakens, which is why speed falls with distance.",
-   "p": "Closer or cleaner usually means faster."
+   "f": "802.11k gives clients a neighbor report listing nearby APs, which speeds up scanning.",
+   "p": "Less scanning means less time off-channel."
   },
   {
-   "f": "The Wi-Fi Alliance certifies products with the Wi-Fi logo. A separate group, IEEE, writes the 802.11 standards.",
-   "p": "Look for the Wi-Fi CERTIFIED logo on the box."
+   "f": "802.11v lets an AP suggest that a client move to a better AP.",
+   "p": "Clients can ignore it, so test with your real devices."
   },
   {
-   "f": "802.11a and 802.11b were both finalized in 1999. The 'a' version used 5 GHz and 'b' used 2.4 GHz.",
-   "p": "The b version reached 11 Mbps, which felt fast at the time."
+   "f": "802.11r (Fast BSS Transition) speeds up re-authentication when roaming.",
+   "p": "Some older clients struggle with it, so test before enabling broadly."
   },
   {
-   "f": "WiFi devices listen before they transmit, a method called CSMA/CA.",
-   "p": "It's like polite conversation. In a busy room, everyone waits longer."
+   "f": "Voice roams should finish well under 150 ms, and 50 ms is a common target.",
+   "p": "Fast roaming features and good RF design make that possible."
   },
   {
-   "f": "Your router sends a beacon about ten times a second to announce its network.",
-   "p": "That's how your phone finds nearby networks."
+   "f": "802.1X can slow roaming if every move needs a full RADIUS exchange.",
+   "p": "Use fast roaming methods such as 802.11r or OKC."
   },
   {
-   "f": "A network name (SSID) can be up to 32 bytes long.",
-   "p": "Skip personal details like your surname or address in it."
+   "f": "Opportunistic Key Caching lets a client reuse keys across APs, but support varies by vendor and client.",
+   "p": "Check support in both the controller and the client devices."
   },
   {
-   "f": "Wi-Fi HaLow (802.11ah) uses sub-1 GHz radio for low-power devices, with reach up to about a kilometer in open areas.",
-   "p": "It's aimed at sensors and IoT rather than streaming."
+   "f": "Roaming problems are often client problems rather than AP problems.",
+   "p": "Test with the devices your users actually carry."
   },
   {
-   "f": "Wi-Fi Direct lets two devices connect to each other with no router.",
-   "p": "Printers and screen mirroring often use it."
+   "f": "Roaming thresholds differ by device, driver and OS, so one network can feel different to different clients.",
+   "p": "Capture roaming behavior with real devices in your environment."
   },
   {
-   "f": "AirPlay and Chromecast need your phone and the TV on the same network.",
-   "p": "If casting can't find a TV, check you aren't on the guest network."
+   "f": "WPA3-Enterprise includes a 192-bit security mode for sensitive environments.",
+   "p": "It requires compatible RADIUS servers and clients."
   },
   {
-   "f": "WiFi calling lets your phone place calls over WiFi where mobile signal is weak.",
-   "p": "Switch it on in phone settings if you get poor reception at home."
+   "f": "EAP-TLS uses certificates on both server and client and is generally considered the strongest common 802.1X method.",
+   "p": "Plan certificate issuance and renewal before rollout."
   },
   {
-   "f": "The '5G' on a router's 5 GHz band has nothing to do with 5G mobile networks.",
-   "p": "Same name, completely different technology."
+   "f": "PEAP-MSCHAPv2 relies on passwords and is weak if clients don't validate the server certificate.",
+   "p": "Make sure clients are set to validate the RADIUS server certificate."
   },
   {
-   "f": "Router names like AX3000 add up the speeds of every band. No single device gets that number.",
-   "p": "Compare the WiFi standard and bands, not just the headline figure."
+   "f": "Protected Management Frames (802.11w) protect deauthentication and disassociation frames from spoofing.",
+   "p": "WPA3 requires them, and WPA2 networks benefit too."
   },
   {
-   "f": "ISPs advertise megabits per second, but downloads are shown in megabytes. Divide by eight.",
-   "p": "500 Mbps is at best about 62 MB per second."
+   "f": "6 GHz networks mandate WPA3 or Enhanced Open, with Protected Management Frames.",
+   "p": "Plan client compatibility before enabling 6 GHz SSIDs."
   },
   {
-   "f": "Thread, used by many Matter smart home devices, is its own low-power mesh and doesn't use your WiFi.",
-   "p": "Some smart speakers and hubs act as the Thread border router."
+   "f": "Rogue AP detection compares what your APs hear against an authorized list.",
+   "p": "Decide in advance how to respond to neighbors versus real threats."
   },
   {
-   "f": "Zigbee smart devices share the 2.4 GHz band with WiFi and can clash with it.",
-   "p": "Choose WiFi and Zigbee channels that don't overlap."
+   "f": "Wireless intrusion prevention can detect deauth floods, evil twins and rogue APs.",
+   "p": "Dedicated sensors, or APs in monitor mode, do the watching."
   },
   {
-   "f": "Many smart home gadgets only support 2.4 GHz WiFi.",
-   "p": "Keep 2.4 GHz switched on, or setup may fail."
+   "f": "VLANs separate traffic by SSID or by user role.",
+   "p": "Dynamic VLAN assignment from RADIUS avoids multiplying SSIDs."
   },
   {
-   "f": "During setup, some devices need your phone on the same 2.4 GHz network.",
-   "p": "If pairing fails, temporarily connect your phone to 2.4 GHz."
+   "f": "Guest networks should be isolated from the corporate network with their own VLAN and firewall rules.",
+   "p": "Rate-limit guests and turn on client isolation."
   },
   {
-   "f": "WiFi's ancestor was ALOHAnet, a radio network built at the University of Hawaii in 1971.",
-   "p": "Its way of sharing one channel inspired Ethernet and WiFi."
+   "f": "Captive portals control access but don't encrypt traffic by themselves.",
+   "p": "Enhanced Open (OWE) can add encryption to guest networks."
   },
   {
-   "f": "In 1985 the FCC opened the 2.4 GHz ISM band to unlicensed use, which made WiFi possible.",
-   "p": "That's why you don't need a license to run a router."
+   "f": "Wi-Fi 6 introduced BSS Coloring so devices can tell nearby same-channel cells apart.",
+   "p": "It improves spatial reuse in dense deployments."
   },
   {
-   "f": "The Wi-Fi Alliance formed in 1999, and the first certified products arrived in 2000.",
-   "p": "Certification is why devices from different brands work together."
+   "f": "Target Wake Time schedules when IoT clients wake, which reduces contention and saves battery.",
+   "p": "Benefits depend on client support."
   },
   {
-   "f": "Apple's iBook with AirPort in 1999 was one of the first mainstream laptops with WiFi.",
-   "p": "It helped popularize wireless at home."
+   "f": "Wi-Fi 7 Multi-Link Operation lets a client use several bands at once for lower latency.",
+   "p": "It needs Wi-Fi 7 clients and APs."
   },
   {
-   "f": "WiFi uses non-ionizing radio waves, which lack the energy to damage DNA the way X-rays do.",
-   "p": "Health agencies haven't found harm at normal home exposure levels."
+   "f": "Wi-Fi 7's 320 MHz channels exist only in 6 GHz, and the US has room for just three.",
+   "p": "Wide channels suit low-density sites far better than dense ones."
   },
   {
-   "f": "Wi-Fi CERTIFIED 7 launched in January 2024, so many newer phones and laptops already support it.",
-   "p": "Check device specs before paying for a Wi-Fi 7 router."
+   "f": "Clients find 6 GHz networks faster on Preferred Scanning Channels.",
+   "p": "Consider PSC channels when planning 20 MHz channel layouts."
   },
   {
-   "f": "Hotel and cafe WiFi often uses a captive portal, a login page that appears when you open a browser.",
-   "p": "If the page doesn't show, open a plain http site to trigger it."
+   "f": "6 GHz has no legacy devices, so every client uses modern rates and WPA3.",
+   "p": "It's a clean slate for high-performance SSIDs."
   },
   {
-   "f": "Bandwidth is how much data can flow at once. Latency is how long each piece takes to arrive.",
-   "p": "A fast connection can still feel slow if latency is high."
+   "f": "US 6 GHz has power classes, including low power indoor and standard power that requires a coordination system.",
+   "p": "Most indoor enterprise APs use low power indoor mode."
   },
   {
-   "f": "Restarting a router clears its memory and reconnects it to your provider, which fixes many odd slowdowns.",
-   "p": "If it needs a weekly reboot, check for firmware updates or replace it."
+   "f": "Uplink OFDMA in Wi-Fi 6 lets the AP schedule client transmissions.",
+   "p": "It reduces collisions on busy cells."
   },
   {
-   "f": "Full bars but no internet usually means the problem is beyond your WiFi.",
-   "p": "Test a second device, then restart the modem and router."
+   "f": "Wi-Fi 4 (802.11n) introduced MIMO and 40 MHz channel bonding.",
+   "p": "Many 2.4 GHz IoT clients still rely on it."
   },
   {
-   "f": "A modem connects you to your provider. A router creates your WiFi. Many provider boxes do both.",
-   "p": "A separate router can give you better WiFi."
+   "f": "Passpoint (Hotspot 2.0) lets devices join networks automatically and securely using credentials.",
+   "p": "Common in airports and campuses with roaming agreements."
   },
   {
-   "f": "Slow DNS can make pages hang before they load, even when your speed test looks great.",
-   "p": "Try a public DNS like 1.1.1.1 or 8.8.8.8."
+   "f": "A packet capture reveals retries, data rates and management frames that controllers hide.",
+   "p": "Retry rates above roughly 10 percent are worth investigating."
   },
   {
-   "f": "Double NAT happens when two routers both hand out addresses, and it can break gaming and some apps.",
-   "p": "Set the second router to access point or bridge mode."
+   "f": "High retry rates usually point to low SNR, interference or hidden nodes, not to the network core.",
+   "p": "Fix the RF before blaming the switch or WAN."
   },
   {
-   "f": "If a device won't reconnect after a router change, forget the network and rejoin.",
-   "p": "Old saved security settings can conflict with the new ones."
+   "f": "In a hidden node problem, two clients can't hear each other but both reach the AP, so they collide.",
+   "p": "Better cell design and RTS/CTS reduce it."
   },
   {
-   "f": "Two devices with the same IP address can knock each other offline.",
-   "p": "Let the router assign addresses automatically instead of setting them by hand."
+   "f": "Test roaming by walking the route with a client capturing, not by watching the controller alone.",
+   "p": "The client's view is the one that matters."
   },
   {
-   "f": "Routers that overheat can slow down or drop connections.",
-   "p": "Keep vents clear and don't stack the router on warm electronics."
+   "f": "Controller logs show the AP's view, not what the client experienced.",
+   "p": "Capture from the client side too."
   },
   {
-   "f": "USB 3.0 devices and cables can generate noise that interferes with 2.4 GHz WiFi.",
-   "p": "Move USB 3 drives and hubs away from the router, or use 5 GHz."
+   "f": "Slow DHCP or DNS can look like bad Wi-Fi to users.",
+   "p": "Time each stage: association, authentication, DHCP, then DNS."
   },
   {
-   "f": "Pinging your router and then a website shows whether trouble is in your WiFi or at your provider.",
-   "p": "Slow replies from the router point at WiFi. Slow replies beyond it point at the internet."
+   "f": "Ping measures latency and iPerf measures throughput, and they answer different questions.",
+   "p": "Run both from the real client location."
   },
   {
-   "f": "Evening slowdowns can come from congestion on your provider's shared network, not your WiFi.",
-   "p": "Run speed tests at different times of day to check."
+   "f": "Test during busy periods. An empty-building survey misses contention and interference.",
+   "p": "Re-test at peak hours before sign-off."
   },
   {
-   "f": "Walking around with a WiFi analyzer app finds dead spots faster than guessing.",
-   "p": "Note the weakest rooms before you move the router or add a node."
+   "f": "Keep an RF baseline from the day the network goes live.",
+   "p": "Without one, 'it used to work' can't be proven. Store survey data and AP settings together."
   },
   {
-   "f": "A damaged Ethernet cable can quietly drop a wired link from gigabit to 100 Mbps.",
-   "p": "If a wired device is stuck at 100 Mbps, try a new cable."
+   "f": "Interference from non-Wi-Fi sources often shows up as high noise or channel utilization with few clients.",
+   "p": "Compare utilization with client counts to spot it."
   }
  ]
 }
